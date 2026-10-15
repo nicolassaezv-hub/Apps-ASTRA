@@ -1,10 +1,47 @@
 # Manual de Multi-Model Workspace Made For Data Science
+
 # Informacion general
+
+Multi-Model Workspace funciona como una central de conversacion de contexto compartido.
+Por prompt se añade una cantidad de modelos IA a usar, sus respectivas APIs y un registro de sesion para el usuario
+
+Esta conexion asegura un mismo contexto para todos los modelos y conversacion entre modelos de lenguaje preferidos
+Independiente si son de pago o gratis Multi-Model Workspace permite la edicion de su prompt para adaptar el Workspace
+Existe de por si un prompt de parametros depara mantener seguridad y etica
+
 
 # Investigacion
 
+
 # Detales a incluir
 
-# Parametros a incluir en la APP (SaaS
+Multi-Model Workspace permite la integracion de Proyectos con funciones claras principalmente
+
+- Investigacion academica:
+Esta funcion permite un prompt propuesto de busqueda por el usuario, un quick search y emparejamiento del tema para luego permitirse una investigacion academica sobre el tema a tratar.
+Esta investigacion sistematizada debe usar fuentes de academia como sus centros de datos entre ellos se enlista:
+
+- scielo
+- Google academico
+- + Sitios que compongan bases cientificas
+
+Preparando no un informe sino un listado ajustado y filtrado por IA para encontrar el sustento argumentativo o factual del tema a tratar
+
+Una vez hecha la investigacion se pueden filtrar sobre 150 resultados (Limite 200) por:
+
+-Fecha
+-
+
+- Big Idea :
+Un estilo de planning unico que permite crear un proyecto/tema de discusion y darle forma con base formal funcional. Permite que las interacciones sean paso a paso osea, se entrega una idea via chat luego otra, hasta hilar el tema y se verifica la "solidez" del tema formado mediante un boton de confirmacion para dejar de hilar ideas y dar un vistazo general de como funciona su idea + una sola sugerencia
+
+- 
+
+Checkpoints por cada peticion o tarea, de completar el uso limitado de un modelo (motor IA) durante
+
+
+
+# Parametros a incluir en la APP (SaaS)
+
 
 # Historial de avance
